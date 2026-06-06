@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; }
+body {
+  margin: 0;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  @apply bg-slate-950 text-slate-50;
+}
+.glass {
+  @apply border border-white/10 bg-slate-900/70 shadow-glass backdrop-blur-xl;
+}
+.input {
+  @apply h-11 w-full rounded-lg border border-slate-800 bg-slate-900 px-3 text-sm outline-none transition focus:border-primary focus:ring-4 focus:ring-blue-500/10;
+}
+.btn {
+  @apply inline-flex h-11 items-center justify-center gap-2 rounded-lg px-4 text-sm font-semibold transition active:scale-[.98];
+}
+.btn-primary { @apply btn bg-primary text-white shadow-lg shadow-blue-600/20 hover:bg-blue-700; }
+.btn-muted { @apply btn border border-slate-800 bg-slate-900 hover:bg-slate-800; }

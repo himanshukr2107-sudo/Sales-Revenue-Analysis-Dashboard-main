@@ -1,0 +1,24 @@
+services:
+  - type: web
+    name: sales-revenue-dashboard-api
+    env: python
+    buildCommand: pip install --only-binary=:all: -r requirements.txt
+    startCommand: python app.py
+    envVars:
+      - key: SECRET_KEY
+        generateValue: true
+      - key: JWT_SECRET
+        generateValue: true
+      - key: DATABASE_URL
+        fromDatabase:
+          name: sales-dashboard-db
+          property: connectionString
+      - key: FRONTEND_ORIGIN
+        value: https://your-vercel-app.vercel.app
+      - key: UPLOAD_FOLDER
+        value: backend/uploads
+
+databases:
+  - name: sales-dashboard-db
+    databaseName: sales_dashboard
+    user: sales_dashboard_user

@@ -1,0 +1,16 @@
+date,product,category,quantity,revenue,profit
+2026-01-05,MacBook Pro,Electronics,3,7200,2100
+2026-01-12,Office Chair,Furniture,8,2400,760
+2026-01-20,Analytics Suite,Software,12,6000,4200
+2026-02-03,MacBook Pro,Electronics,5,12000,3500
+2026-02-14,Standing Desk,Furniture,6,5100,1600
+2026-02-21,CRM License,Software,20,9000,6100
+2026-03-02,Noise Headphones,Electronics,18,5400,1800
+2026-03-10,Analytics Suite,Software,17,8500,5950
+2026-03-19,Office Chair,Furniture,10,3000,950
+2026-04-05,MacBook Pro,Electronics,7,16800,4900
+2026-04-13,CRM License,Software,26,11700,7950
+2026-04-28,Standing Desk,Furniture,9,7650,2400
+2026-05-08,Noise Headphones,Electronics,25,7500,2500
+2026-05-18,Analytics Suite,Software,22,11000,7700
+2026-05-30,Office Chair,Furniture,14,4200,1330
